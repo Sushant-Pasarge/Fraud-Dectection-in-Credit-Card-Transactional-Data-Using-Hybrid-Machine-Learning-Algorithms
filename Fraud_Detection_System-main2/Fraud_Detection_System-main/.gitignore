@@ -1,3 +1,4 @@
 *.csv
-dataset.csv
-creditcard.csv
+.streamlit/
+config.ini
+secrets.toml
